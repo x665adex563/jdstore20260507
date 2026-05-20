@@ -18,7 +18,7 @@ class Admin::ProductsController < ApplicationController
   end
 
   def index
-    @products = Product.all
+    @products = Product.order(id: :desc)
   end
 
   def edit
