@@ -22,7 +22,7 @@
           </thead>
 
           <tbody class="divide-y divide-gray-100 bg-white">
-            <% cart_items.each do |cart_item| %>
+            <% @cart_items.each do |cart_item| %>
               <tr class="hover:bg-gray-50">
                 <td class="px-4 py-4 text-sm text-gray-800">
                   <%= link_to cart_item.product.title,
