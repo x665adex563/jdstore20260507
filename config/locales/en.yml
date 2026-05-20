@@ -219,6 +219,7 @@ en:
         product_pic: "Product Image"
         name: "Name"
         price: "Price"
+        stock: "Stock"
         options: "Options"
         edit: "Edit"
         delete: "Delete"

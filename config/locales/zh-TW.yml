@@ -195,6 +195,7 @@ zh-TW:
         product_pic: "商品圖片"
         name: "商品名稱"
         price: "價格"
+        stock: "庫存數量"
         options: "操作"
         edit: "編輯"
         delete: "刪除"
@@ -230,6 +231,7 @@ zh-TW:
         title: "訂單管理"
         created_at: "建立時間"
         user: "使用者"
+        total: "總金額"
         status: "狀態"
         no_orders: "目前沒有訂單"
 

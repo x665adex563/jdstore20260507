@@ -11,16 +11,19 @@
         <table class="min-w-full divide-y divide-gray-200">
           <thead class="bg-gray-50">
             <tr>
-              <th class="px-6 py-3 text-left text-sm font-semibold text-gray-700">
+              <th class="px-6 py-3 text-center text-sm font-semibold text-gray-700">
                 #
               </th>
               <th class="px-6 py-3 text-left text-sm font-semibold text-gray-700">
                 <%= t("admin.orders.index.created_at") %>
               </th>
-              <th class="px-6 py-3 text-left text-sm font-semibold text-gray-700">
+              <th class="px-6 py-3 text-center text-sm font-semibold text-gray-700">
                 <%= t("admin.orders.index.user") %>
               </th>
               <th class="px-6 py-3 text-left text-sm font-semibold text-gray-700">
+                <%= t("admin.orders.index.total") %>
+              </th>
+              <th class="px-6 py-3 text-center text-sm font-semibold text-gray-700">
                 <%= t("admin.orders.index.status") %>
               </th>
             </tr>
@@ -28,7 +31,7 @@
          <tbody class="divide-y divide-gray-100 bg-white">
             <% @orders.each do |order| %>
               <tr class="hover:bg-gray-50">
-                <td class="whitespace-nowrap px-6 py-4 text-sm font-medium text-gray-900">
+                <td class="whitespace-nowrap px-6 py-4 text-center text-sm font-medium text-gray-900">
                   <%= link_to admin_order_path(order.token), class: "text-blue-600 hover:text-blue-800 hover:underline" do %>
                     #<%= order.id %>
                   <% end %>
@@ -38,11 +41,13 @@
                   <%= l(order.created_at, format: :long) %>
                 </td>
 
-                <td class="whitespace-nowrap px-6 py-4 text-sm text-gray-700">
+                <td class="whitespace-nowrap px-6 py-4 text-center text-sm text-gray-700">
                   <%= order.user.email %>
                 </td>
-
-                <td class="whitespace-nowrap px-6 py-4 text-sm">
+                <td class="whitespace-nowrap px-6 py-4 text-sm text-gray-700">
+                  <%= number_to_currency(order.total) %>
+                </td>
+                <td class="whitespace-nowrap px-6 py-4 text-center text-sm">
                   <span class="inline-flex rounded-full bg-gray-100 px-3 py-1 text-xs font-medium text-gray-700">
                     <%= t("admin.orders.states.#{order.aasm_state}", default: order.aasm_state.humanize) %>
                   </span>

@@ -29,6 +29,9 @@
           <th class="px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider text-gray-500">
             <%= t("admin.products.index.price") %>
           </th>
+          <th class="px-6 py-3 text-center text-xs font-semibold uppercase tracking-wider text-gray-500">
+            <%= t("admin.products.index.stock") %>
+          </th>
           <th class="w-[260px] px-6 py-3 text-xs font-semibold tracking-wider text-gray-500">
             <div class="flex justify-center">
               <%= t("admin.products.index.options") %>
@@ -60,7 +63,9 @@
             <td class="px-6 py-4 text-sm text-gray-700">
               <%= number_to_currency(product.price, unit: t("currency.unit"), precision: 0) %>
             </td>
-
+            <td class="px-6 py-4 text-center text-sm text-gray-700">
+              <%= product.quantity %>
+            </td>
             <td class="w-[260px] whitespace-nowrap px-6 py-4 text-sm">
               <div class="flex items-center justify-center gap-2 whitespace-nowrap">
                 <%= link_to edit_admin_product_path(product),
