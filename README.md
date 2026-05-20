@@ -1,6 +1,6 @@
 # JD Store
 
-A full-stack Ruby on Rails e-commerce platform built for portfolio demonstration, featuring shopping cart, order management, and admin workflow systems.
+A Ruby on Rails e-commerce application featuring a shopping cart system, order management system, and admin dashboard.
 
 ---
 
@@ -12,21 +12,21 @@ https://www.jdstoreapp.com/
 
 ## Demo Video
 
-This demo follows a full user flow from browsing products to order creation, followed by admin management and order status transitions.
-
 https://www.youtube.com/watch?v=wQBasrAbekg
+
+Shows full user and admin workflow from shopping to order management.
 
 ---
 
 ### Test Accounts
 
 **User**
-Email: 112233@gmail.com
-Password: 11223
+Email: `admin_demo@jdstoreapp.com`
+Password: demo123
 
 **Admin**
-Email: 123456@gmail.com
-Password: 123456
+Email: `user_demo@jdstoreapp.com`
+Password: demo123
 
 > This project is a portfolio demonstration and is not intended for production use.
 
@@ -35,65 +35,67 @@ Password: 123456
 
 ## Tech Stack
 
-**Backend**
+### Backend
 * Ruby on Rails
-* PostgreSQL
+* SQLite3 (dev/test), PostgreSQL (production)
 
-**Frontend**
-* HTML / CSS / JavaScript
-* Tailwind CSS
+### Frontend
+* HTML / CSS / JavaScript / Tailwind CSS
 
-**Authentication & Logic**
-* Devise (User authentication)
-* AASM (Order state machine)
+### Authentication & Logic
+* Devise (authentication)
+* AASM (order state machine)
 
-**Features**
-* i18n for multi-language support (EN / zh-TW)
-* Action Mailer (Order confirmation emails)
-
-**Deployment**
-* Render
-
-**Version Control**
+### Others
+* i18n (EN / zh-TW)
+* Action Mailer (email notifications)
+* Render (deployment)
 * Git / GitHub
 
 ---
 
 ## Features
 
-### User System
-* User registration and authentication system
-* Session-based login/logout
-
-### Shopping System
-* Product browsing and listing system
-* Shopping cart management
-* Checkout workflow
-
-### Order System
-* Order lifecycle management (creation, tracking, history)
-* State management using AASM
-
-### Internationalization
-* Internationalization support for English and Traditional Chinese (i18n)
-
-### Email Notification
-* Order confirmation email via Action Mailer
+### User Features
+- User registration and session-based login/logout
+- Product browsing page
+- Session-based shopping cart system
+- Dynamic cart quantity updates
+- Checkout and order creation flow
+- Order history and tracking
 
 ### Admin Features
-* Product management (CRUD)
-* Order management overview
+- Product management (CRUD)
+- Order management (view and update status)
+
+### Order System
+- Order lifecycle management (AASM state machine)
+
+### State Machine Diagram
+<img width="599" height="420" alt="image" src="https://github.com/user-attachments/assets/ee95a71f-aee9-4c6c-98f2-20c6322575d2" />
+
+### System Features
+- Internationalization (English / Traditional Chinese i18n)
+- Email notifications (Action Mailer + SendGrid with SPF/DKIM)
 
 ---
 
 ## What I Learned
-* MVC architecture in a full-stack Ruby on Rails application
-* RESTful routing design for product, cart, and order workflows
-* Designed relational database associations between users, orders, and products
-* Implemented order state machine using AASM
-* Applied Git version control in a collaborative development workflow
-* Deployed Rails application on Render
-* Debugged and resolved issues across full-stack development
+- Built a full-stack e-commerce system using Rails MVC architecture
+- Designed RESTful APIs for product, cart, and order workflows
+- Implemented order state machine using AASM
+- Managed relational database associations (User / Order / Product)
+- Applied authentication system using Devise
+- Deployed Rails app to Render
+- Debugged full-stack issues across frontend and backend
+
+---
+
+## Future Improvements
+
+* Migrate session-based cart to persistent cart system
+* Integrate payment gateway (Stripe)
+* Add product search and filtering functionality
 
 ---
 
@@ -125,12 +127,11 @@ Password: 123456
 git clone https://github.com/x665adex563/jdstore20260507.git
 cd jdstore20260507
 bundle install
-rails db:create
+rails db:create # optional (SQLite3 will auto-generate DB file)
 rails db:migrate
 rails db:seed
 bin/dev
 ```
-Make sure PostgreSQL is running before setup.
 
 After starting the server, visit:
 http://localhost:3000
@@ -138,7 +139,7 @@ http://localhost:3000
 ## Environment
 
 Ruby version: 3.2.2  
-Rails version: 8.x  
+Rails version: 8.1.3  
 
 Database:
 - Development: SQLite3 (local testing)
