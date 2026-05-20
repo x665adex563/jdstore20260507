@@ -21,11 +21,11 @@ Shows full user and admin workflow from shopping to order management.
 ### Test Accounts
 
 **User**
-Email: `admin_demo@jdstoreapp.com`
+Email: `user_demo@jdstoreapp.com`
 Password: demo123
 
 **Admin**
-Email: `user_demo@jdstoreapp.com`
+Email: `admin_demo@jdstoreapp.com`
 Password: demo123
 
 > This project is a portfolio demonstration and is not intended for production use.
@@ -81,13 +81,12 @@ Password: demo123
 ---
 
 ## What I Learned
-- Built a full-stack e-commerce system using Rails MVC architecture
-- Designed RESTful APIs for product, cart, and order workflows
+- Built a full-stack e-commerce application using Rails MVC architecture
+- Designed RESTful workflows for product, cart, and order management
 - Implemented order state machine using AASM
-- Managed relational database associations (User / Order / Product)
-- Applied authentication system using Devise
-- Deployed Rails app to Render
-- Debugged full-stack issues across frontend and backend
+- Designed relational database associations (User / Order / Product)
+- Implemented authentication using Devise
+- Deployed application to Render
 
 ---
 
@@ -101,6 +100,8 @@ Password: demo123
 
 ## Screenshots
 
+### User Flow
+
 * Homepage
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/719abeca-1ae8-41f8-adc0-82c76b966660" />
 
@@ -112,6 +113,8 @@ Password: demo123
 
 * Checkout page
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a8a609e4-a54b-439a-9831-dcffeccc7fdc" />
+
+### Admin Panel
 
 * Admin dashboard (product management)
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ce3fcbda-0036-4008-bfc7-60205e62e3fa" />
