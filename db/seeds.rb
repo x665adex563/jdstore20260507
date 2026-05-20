@@ -8,7 +8,7 @@
 #     MovieGenre.find_or_create_by!(name: genre_name)
 #   end
 
-user = User.find_or_initialize_by(email: "admin_demo@jdstore.com")
+user = User.find_or_initialize_by(email: "admin_demo@jdstoreapp.com")
 user.password = "demo123"
 user.password_confirmation = "demo123"
 user.is_admin = true
