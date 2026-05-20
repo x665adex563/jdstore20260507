@@ -7,5 +7,6 @@ class CartsController < ApplicationController
 
   def checkout
     @order = Order.new
+    @cart_items = current_cart.cart_items.order(id: :asc)
   end
 end
