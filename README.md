@@ -12,7 +12,7 @@ https://www.jdstoreapp.com/
 
 ## Demo Video
 
-https://www.youtube.com/watch?v=wQBasrAbekg
+https://www.youtube.com/watch?v=MonPDg_3Nik
 
 Shows full user and admin workflow from shopping to order management.
 
