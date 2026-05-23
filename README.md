@@ -105,24 +105,24 @@ Password: demo123
 ### User Flow
 
 * Homepage
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/719abeca-1ae8-41f8-adc0-82c76b966660" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c9dd8d56-6ac0-466f-a25f-a18b27e96636" />
 
 * Product page
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4e2b4b7f-2f86-4dd0-b2c2-391acb2b3e55" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/771d5e39-2879-479d-b074-3d9f24c43651" />
 
 * Cart page
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a19df5f2-623a-4162-b24f-50d6f51e8853" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/19994da6-81a6-4110-9ce9-600a3ef88380" />
 
 * Checkout page
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a8a609e4-a54b-439a-9831-dcffeccc7fdc" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9ae60444-cf15-409a-a14b-28ec53a3b6ea" />
 
 ### Admin Panel
 
 * Admin dashboard (product management)
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ce3fcbda-0036-4008-bfc7-60205e62e3fa" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ba8b87c0-ec32-41cb-a5e8-a80ee1748b74" />
 
 * Admin dashboard (order management)
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4dc42c1b-4abf-432e-9dd7-391a0e016072" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/26c45f2b-46f6-49ea-934a-0ac1ba7958f1" />
 
 ---
 
