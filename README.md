@@ -12,7 +12,7 @@ https://www.jdstoreapp.com/
 
 ## Demo Video
 
-https://www.youtube.com/watch?v=MonPDg_3Nik
+https://www.youtube.com/watch?v=wQBasrAbekg
 
 Shows full user and admin workflow from shopping to order management.
 
@@ -48,7 +48,7 @@ Password: demo123
 
 ### Others
 * i18n (EN / zh-TW)
-* Action Mailer (email notifications)
+* Action Mailer + SendGrid (email notifications, SPF/DKIM configured)
 * Render (deployment)
 * Git / GitHub
 
@@ -86,6 +86,8 @@ Password: demo123
 - Implemented order state machine using AASM
 - Designed relational database associations (User / Order / Product)
 - Implemented authentication using Devise
+- Configured SendGrid with SPF/DKIM for production email deliverability
+- Managed environment-specific database configuration (SQLite3 → PostgreSQL)
 - Deployed application to Render
 
 ---
